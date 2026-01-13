@@ -1,0 +1,8 @@
+go to mongodb.com
+click on connect
+click on compass
+copy the link add your username and password
+open mongocompass
+click on (+) new connection
+paste the link and click on connect
+You are connected
